@@ -1,0 +1,45 @@
+# Privacy Policy for Sunmeadow
+
+**Effective Date:** December 29, 2026  
+**Developer Contact:** ramedde4007@gmail.com  
+**Package Name:** `com.aistudio.sunmeadow.tatwvr`
+
+Sunmeadow ("we", "our", or "us") values your privacy. This Privacy Policy explains how information is collected, used, and protected when you play the Sunmeadow Android application.
+
+## 1. Information We Collect
+
+- **Guest Play (Optional Local Data):** If you choose to play without signing in, your player name, farm layout, coins, XP, daily quests, and achievements are stored locally on your device.
+- **Google Sign-In & Cloud Saves (Optional):** If you choose to sign in with Google, we use **Firebase Authentication** and **Google Credential Manager** to authenticate your account. We receive basic profile details (such as your user ID and display name) and store your farm progress and multiplayer Colour Challenge participation in **Google Cloud Firestore**.
+- **Advertising Data:** Sunmeadow uses **Google AdMob** to serve optional rewarded video ads. AdMob may collect device identifiers (such as the Android Advertising ID), IP address, app interaction data, and diagnostic information in accordance with Google's Privacy Policy.
+- **App Security & Diagnostics:** Sunmeadow uses **Firebase App Check** (reCAPTCHA) to protect multiplayer rooms and cloud data from abuse.
+
+## 2. How We Use Information
+
+We use collected information solely to:
+- Save and synchronize your game progress across devices when signed in.
+- Operate live multiplayer Colour Challenge rooms and determine round winners.
+- Deliver optional rewarded video ads that grant in-game coin bonuses or rush boosts.
+- Maintain app security, prevent fraud/cheating, and improve gameplay stability.
+
+## 3. Data Sharing & Third-Party Services
+
+We do not sell your personal information. Data is processed only by the trusted third-party SDKs integrated into the app:
+- **Google Play Services & Google AdMob** — [Google Privacy Policy](https://policies.google.com/privacy)
+- **Firebase (Authentication, Firestore, App Check)** — [Firebase Privacy & Security](https://firebase.google.com/support/privacy)
+
+## 4. Data Retention & Account Deletion
+
+- Local guest data can be cleared at any time using the **Restart town** option in the app or by uninstalling the app / clearing app storage in Android settings.
+- If you signed in with Google and would like your cloud save data or account deleted, please contact us at **ramedde4007@gmail.com** with your player name or Google account email associated with the game.
+
+## 5. Children's Privacy
+
+Sunmeadow is not directed toward children under 13 (or the applicable age in your country) for collecting personal information. We do not knowingly collect personal information from children without parental consent. If you believe a child has provided personal information, contact us at **ramedde4007@gmail.com** to request deletion.
+
+## 6. Changes to This Policy
+
+We may update this Privacy Policy as features evolve. Updates will be posted on this page with an updated effective date.
+
+## 7. Contact
+
+If you have questions about this Privacy Policy, email **ramedde4007@gmail.com**.
